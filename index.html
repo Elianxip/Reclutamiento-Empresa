@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pixel Nova Solutions - Plataforma de Reclutamiento y Evaluación Técnica. Evalúa tus habilidades y aplica a nuestras posiciones disponibles.">
+    <meta name="keywords" content="reclutamiento, evaluación técnica, desarrollo web, empleo, programación, Pixel Nova Solutions">
+    <meta name="author" content="Pixel Nova Solutions">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Pixel Nova Solutions - Reclutamiento">
+    <meta property="og:description" content="Evalúa tus habilidades técnicas y aplica a posiciones en desarrollo web">
+    <meta property="og:type" content="website">
+    
+    <title>Pixel Nova Solutions | Reclutamiento & Evaluación Técnica</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+    <!-- ========================================
+         PARTÍCULAS DE FONDO (decorativas)
+    ========================================= -->
+    <div class="particles-bg" aria-hidden="true">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- ========================================
+         NAVBAR - Navegación principal
+    ========================================= -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container container">
+            <a href="#home" class="navbar-logo">
+                <span class="logo-icon">◆</span>
+                Pixel<span class="logo-accent">Nova</span>
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menú de navegación" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <ul class="navbar-links" id="navbar-links">
+                <li><a href="#home" class="active" data-section="home">Inicio</a></li>
+                <li><a href="#test" data-section="test">Evaluación</a></li>
+                <li><a href="#jobs" data-section="jobs">Empleos</a></li>
+                <li><a href="#apply" data-section="apply">Aplicar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         SECCIÓN: HOME - Página de inicio
+    ========================================= -->
+    <section class="section active" id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-dot"></span>
+                    Estamos contratando
+                </div>
+                
+                <h1 class="hero-title animate-fade-in-up">
+                    Construye el futuro con
+                    <span class="gradient-text">Pixel Nova Solutions</span>
+                </h1>
+                
+                <p class="hero-subtitle animate-fade-in-up" style="animation-delay: 0.2s;">
+                    Demuestra tus habilidades técnicas con nuestra evaluación inteligente 
+                    y accede a oportunidades de trabajo en desarrollo web de primer nivel.
+                </p>
+                
+                <div class="hero-cta animate-fade-in-up" style="animation-delay: 0.4s;">
+                    <button class="btn btn-primary btn-lg" onclick="App.navigateTo('test')">
+                        <span class="btn-icon">🧠</span>
+                        Comenzar Evaluación
+                    </button>
+                    <button class="btn btn-secondary btn-lg" onclick="App.navigateTo('jobs')">
+                        <span class="btn-icon">💼</span>
+                        Ver Empleos
+                    </button>
+                </div>
+                
+                <div class="hero-stats animate-fade-in-up" style="animation-delay: 0.6s;">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="10">10+</span>
+                        <span class="stat-label">Posiciones Abiertas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">50+</span>
+                        <span class="stat-label">Profesionales en el Equipo</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="200">200+</span>
+                        <span class="stat-label">Proyectos Completados</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Elementos decorativos del hero -->
+            <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+            <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features container">
+            <div class="features-grid stagger-children">
+                <div class="feature-card animate-fade-in-up">
+                    <div class="feature-icon">📝</div>
+                    <h3 class="feature-title">Evaluación de Afinidad</h3>
+                    <p class="feature-description">
+                        Prueba con preguntas situacionales, trabajo en equipo y habilidades blandas. 
+                        El sistema analiza tu perfil profesional para encontrar el mejor equipo para ti.
+                    </p>
+                </div>
+                <div class="feature-card animate-fade-in-up">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Resultado Instantáneo</h3>
+                    <p class="feature-description">
+                        Recibe tu clasificación automática: Principiante, Junior, 
+                        Semi-Senior o Senior, con recomendaciones personalizadas.
+                    </p>
+                </div>
+                <div class="feature-card animate-fade-in-up">
+                    <div class="feature-icon">🚀</div>
+                    <h3 class="feature-title">Aplica al Instante</h3>
+                    <p class="feature-description">
+                        Basado en tu resultado, te sugerimos los mejores puestos. 
+                        Aplica directamente con tu evaluación adjunta.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN: TEST - Evaluación técnica
+    ========================================= -->
+    <section class="section" id="test">
+        <div class="test-container container">
+            
+            <!-- Intro del Test (visible antes de iniciar) -->
+            <div id="test-intro" class="test-intro">
+                <div class="test-intro-card animate-fade-in-up">
+                    <div class="test-intro-icon">🧠</div>
+                    <h1 class="section-title">Perfil <span class="gradient-text">Profesional</span></h1>
+                    <p class="test-intro-description">
+                        Esta prueba evaluará tus habilidades blandas y enfoque hacia el trabajo. 
+                        Incluye preguntas de resolución de problemas, trabajo en equipo y liderazgo.
+                    </p>
+                    
+                    <div class="test-info-cards">
+                        <div class="info-card">
+                            <span class="info-icon">📋</span>
+                            <span class="info-label">Preguntas</span>
+                            <span class="info-value">20</span>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon">⏱️</span>
+                            <span class="info-label">Tiempo</span>
+                            <span class="info-value">5 min</span>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon">🎯</span>
+                            <span class="info-label">Categorías</span>
+                            <span class="info-value">4</span>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon">📊</span>
+                            <span class="info-label">Niveles</span>
+                            <span class="info-value">4</span>
+                        </div>
+                    </div>
+
+                    <div class="test-rules">
+                        <h3>📌 Instrucciones</h3>
+                        <ul>
+                            <li>Lee cada pregunta cuidadosamente antes de responder</li>
+                            <li>Cada pregunta tiene una sola respuesta correcta</li>
+                            <li>Algunas preguntas avanzadas se desbloquean según tu rendimiento</li>
+                            <li>El temporizador es opcional pero recomendado</li>
+                            <li>No puedes retroceder una vez respondida la pregunta</li>
+                        </ul>
+                    </div>
+
+                    <div class="test-timer-toggle">
+                        <label class="toggle-container" for="timer-toggle">
+                            <input type="checkbox" id="timer-toggle" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label">Activar temporizador (5 min)</span>
+                        </label>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-lg btn-block" onclick="TestEngine.start()" id="start-test-btn">
+                        <span class="btn-icon">🚀</span>
+                        Comenzar Prueba
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Área de Test (visible durante la prueba) -->
+            <div id="test-area" class="test-area" style="display: none;">
+                <!-- Header del test -->
+                <div class="test-header">
+                    <div class="test-header-left">
+                        <span id="progress-text" class="question-counter">Pregunta 1 de 20</span>
+                    </div>
+                    <div class="test-header-right">
+                        <div class="timer" id="test-timer">05:00</div>
+                    </div>
+                </div>
+                
+                <!-- Barra de progreso -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar" style="width: 0%"></div>
+                </div>
+                
+                <!-- Contenedor de pregunta -->
+                <div id="question-container" class="question-card">
+                    <!-- Las preguntas se renderizan dinámicamente aquí -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN: RESULTS - Resultados
+    ========================================= -->
+    <section class="section" id="results">
+        <div class="results-container container">
+            <div id="results-content">
+                <!-- Los resultados se renderizan dinámicamente aquí -->
+                <div class="results-placeholder animate-fade-in-up">
+                    <div class="placeholder-icon">📊</div>
+                    <h2>Aún no hay resultados</h2>
+                    <p>Completa la evaluación técnica para ver tus resultados.</p>
+                    <button class="btn btn-primary" onclick="App.navigateTo('test')">
+                        Ir a la Evaluación
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN: JOBS - Empleos disponibles
+    ========================================= -->
+    <section class="section" id="jobs">
+        <div class="jobs-container container">
+            <div class="section-header animate-fade-in-up">
+                <span class="section-badge">💼 Oportunidades</span>
+                <h1 class="section-title">Trabaja con <span class="gradient-text">Nosotros</span></h1>
+                <p class="section-subtitle">
+                    Explora nuestras posiciones abiertas y encuentra tu próximo desafío profesional.
+                </p>
+            </div>
+            
+            <!-- Filtros -->
+            <div class="jobs-filters" id="jobs-filters">
+                <!-- Los filtros se renderizan dinámicamente -->
+            </div>
+            
+            <!-- Grid de empleos -->
+            <div class="jobs-grid" id="jobs-grid">
+                <!-- Las tarjetas se renderizan dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN: APPLY - Formulario de aplicación
+    ========================================= -->
+    <section class="section" id="apply">
+        <div class="apply-container container">
+            <div class="section-header animate-fade-in-up">
+                <span class="section-badge">📄 Aplicación</span>
+                <h1 class="section-title">Aplica <span class="gradient-text">Ahora</span></h1>
+                <p class="section-subtitle">
+                    Completa el formulario para postularte a una de nuestras posiciones disponibles.
+                </p>
+            </div>
+            
+            <div id="apply-form-container" class="apply-form-wrapper animate-fade-in-up" style="animation-delay: 0.2s;">
+                
+                <!-- Resumen del test -->
+                <div id="test-results-summary" class="test-results-summary" style="display: none;">
+                    <!-- Se llena dinámicamente -->
+                </div>
+                
+                <form id="application-form" class="apply-form" novalidate>
+                    <!-- Información personal -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <span class="form-section-icon">👤</span>
+                            Información Personal
+                        </h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="apply-name" class="form-label">Nombre Completo *</label>
+                                <input 
+                                    type="text" 
+                                    id="apply-name" 
+                                    class="form-input" 
+                                    placeholder="Ej: María García López"
+                                    required
+                                    minlength="3"
+                                    autocomplete="name"
+                                >
+                                <span class="form-error" id="apply-name-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="apply-email" class="form-label">Correo Electrónico *</label>
+                                <input 
+                                    type="email" 
+                                    id="apply-email" 
+                                    class="form-input" 
+                                    placeholder="Ej: maria@email.com"
+                                    required
+                                    autocomplete="email"
+                                >
+                                <span class="form-error" id="apply-email-error"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Experiencia profesional -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <span class="form-section-icon">💼</span>
+                            Experiencia Profesional
+                        </h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="apply-experience" class="form-label">Nivel de Experiencia *</label>
+                                <select id="apply-experience" class="form-select" required>
+                                    <option value="">Selecciona tu nivel...</option>
+                                    <option value="sin-experiencia">Sin experiencia</option>
+                                    <option value="principiante">Principiante (0-1 año)</option>
+                                    <option value="junior">Junior (1-2 años)</option>
+                                    <option value="semi-senior">Semi-Senior (2-4 años)</option>
+                                    <option value="senior">Senior (4+ años)</option>
+                                </select>
+                                <span class="form-error" id="apply-experience-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="apply-portfolio" class="form-label">Portafolio / LinkedIn</label>
+                                <input 
+                                    type="url" 
+                                    id="apply-portfolio" 
+                                    class="form-input" 
+                                    placeholder="https://tu-portafolio.com"
+                                    autocomplete="url"
+                                >
+                                <span class="form-error" id="apply-portfolio-error"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Posición -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <span class="form-section-icon">🎯</span>
+                            Posición Deseada
+                        </h3>
+                        
+                        <div class="form-group">
+                            <label for="apply-position" class="form-label">Puesto al que aplicas *</label>
+                            <select id="apply-position" class="form-select" required>
+                                <option value="">Selecciona un puesto...</option>
+                                <!-- Se llena dinámicamente con JavaScript -->
+                            </select>
+                            <span class="form-error" id="apply-position-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="apply-message" class="form-label">¿Por qué quieres trabajar con nosotros?</label>
+                            <textarea 
+                                id="apply-message" 
+                                class="form-textarea" 
+                                rows="4" 
+                                placeholder="Cuéntanos un poco sobre ti y tu motivación..."
+                                maxlength="500"
+                            ></textarea>
+                            <span class="form-char-count">
+                                <span id="char-count">0</span>/500
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <!-- Submit -->
+                    <div class="submit-section">
+                        <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-application">
+                            <span class="btn-icon">🚀</span>
+                            Enviar Aplicación
+                        </button>
+                        <p class="submit-note">
+                            Al enviar, aceptas que revisemos tu información para fines de reclutamiento.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-icon">◆</span>
+                        Pixel<span class="logo-accent">Nova</span>
+                    </a>
+                    <p class="footer-description">
+                        Empresa de desarrollo web innovadora. Creamos experiencias digitales 
+                        que transforman negocios.
+                    </p>
+                </div>
+                
+                <div class="footer-links-section">
+                    <h4 class="footer-heading">Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#test">Evaluación</a></li>
+                        <li><a href="#jobs">Empleos</a></li>
+                        <li><a href="#apply">Aplicar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-section">
+                    <h4 class="footer-heading">Contacto</h4>
+                    <ul class="footer-links">
+                        <li><span>📧 info@pixelnovasolutions.com</span></li>
+                        <li><span>🌐 www.pixelnovasolutions.com</span></li>
+                        <li><span>📍 Remoto - Global</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pixel Nova Solutions. Todos los derechos reservados.</p>
+                <p class="footer-powered">Plataforma de Reclutamiento v1.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         SCRIPTS
+    ========================================= -->
+    <script src="js/storage.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/jobs.js"></script>
+    <script src="js/evaluator.js"></script>
+    <script src="js/test-engine.js"></script>
+    <script src="js/application.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
